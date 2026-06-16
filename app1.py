@@ -91,6 +91,7 @@ parallelchain = RunnableParallel({
 })
 finalchain = parallelchain | generationchain
 
+#finalchain.get_graph().print_ascii() to check the chain workflow
 
 #Output Generation
 
